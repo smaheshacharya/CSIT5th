@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RegExp</title>
+</head>
+<body>
+   <script>
+    var str = "hello123@gmail.com";
+    var patt1 = /^[a-zA-Z0-9._%+-]+@gmail\.com$/
+    document.write(str.match(patt1));
+    if(str.match(patt1)){
+        document.write("Match found")
+    }
+    else{
+        document.write("Match not found")
+    }
+   </script> 
+</body>
+</html>

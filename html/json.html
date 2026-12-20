@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON</title>
+    <script>
+        const myJSONString = '{"name":"John", "age":30, "city":"New York"}';
+        const myJSONObject = JSON.parse(myJSONString);
+        let info = myJSONObject.name + " is " + myJSONObject.age + " years old and lives in " + myJSONObject.city;
+        
+        const myJSONObject2 = {
+            name: "Jane",
+            age: 25,
+            city: "Los Angeles"
+        };
+        const myJSONString2 = JSON.stringify(myJSONObject2);
+    
+
+        
+    </script>
+</head>
+<body>
+    <div id="demo">
+    <script>
+        document.getElementById("demo").innerHTML = info;
+    </script>
+    </div>
+</body>
+</html>

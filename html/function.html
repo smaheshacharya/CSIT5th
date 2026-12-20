@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form name = "regForm" onsubmit = "return validateForm()">
+        Name : <input type = "text" name = "fullname"><br>
+        Age : <input type = "text" name = "age"><br>
+        Email : <input type = "text" name = "email"><br>
+        <input type = "submit" value = "Submit" >
+        <p id = "errorMsg" style="color: red;"></p>
+    </form>
+    <script>
+        function validateForm(){
+            var f = document.forms["regForm"];
+            var err = document.getElementById("errorMsg");
+            if(f.fullname.value.trim()===""){
+                err.innerHTML = "Name is required";
+                f.fullname.focus();
+                return false;
+
+            }
+            var age = Number(f.age.value);
+            if (isNaN(age) || age < 18 || age > 100){
+                err.innerHTML = "Age must be a number between 18 and 100";
+                f.age.focus();
+                return false;
+            }
+            if(!/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/.test(f.email.value)){
+                err.innerHTML = "Invalid email format";
+                f.email.focus();
+                return false;
+            }
+        }
+    </script>
+</body>
+</html>

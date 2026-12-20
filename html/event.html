@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>
+        This example demonstrates how to assign an onmouseover and onmouseout event to an HTML element. When the mouse pointer is moved onto the element, the onmouseover event occurs. When the mouse pointer is moved out of the element, the onmouseout event occurs.
+    </p>
+    <h1 id = "demo">Mouse Over Me</h1>
+    <script>
+        document.getElementById("demo").addEventListener("mouseover", mouseOver);
+        document.getElementById("demo").addEventListener("mouseout", mouseOut);
+        function mouseOver() {
+            document.getElementById("demo").style.color = "red";
+        }
+        function mouseOut() {
+            document.getElementById("demo").style.color = "black";
+        }
+    </script>
+</body>
+</html>

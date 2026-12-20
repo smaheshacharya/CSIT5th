@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Demonstrates the keypress event: </p>
+    <input type="text" id="myInput">
+    <p> You Typed: <span id="output"></span>(<span id="count">0</span>)</p>
+    <script>
+        document.getElementById("myInput").addEventListener("keyup", function(event){
+            document.getElementById("output").innerHTML = this.value;
+            document.getElementById("count").innerHTML = this.value.length;
+            if(this.value.length == 5){
+                alert("You have reached char limit");
+            }
+            if(event.key === "Enter"){
+                alert("You clicked enter");
+            }
+
+;
+        })
+    </script>
+
+</body>
+</html>

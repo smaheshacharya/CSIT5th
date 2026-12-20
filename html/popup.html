@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Popup Boxes in JavaScript</h1>
+    <button onclick="showAlert()">Alert Box</button>
+    <button onclick="showConfirm()">Confirm Box</button>
+    <button onclick="showPrompt()">Prompt Box</button>
+    <script>
+        function showAlert() {
+            alert("This is an alert box!");
+        }
+        function showConfirm(){
+            var result = confirm("Do you want to proceed?");
+
+            if (result == true) {
+                alert("You clicked OK!");
+            } else {
+                alert("You clicked Cancel!");
+            }
+        }
+        function showPrompt() {
+            var name = prompt("Please enter your name:", "Harry Potter");
+            if (name != null) {
+                alert("Hello " + name + "! How are you today?");
+            }
+        }
+    </script>
+</body>
+</html>

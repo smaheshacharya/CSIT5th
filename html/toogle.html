@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <style>
+            #panel{
+                padding:20px;
+                background: #e5eecc;
+                display: none;
+
+            }
+            #flip{
+                padding:8px;
+                background:#b5d5a0;
+                cursor:pointer;
+            }
+        </style>
+    <script src="https://code.jquery.com/jquery-4.1.0.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#flip").click(function(){
+                $("#panel").slideToggle("slow");
+            });
+            $("#fade").click(function(){
+                $("#box").fadeToggle(1000,function(){
+                    console.log("The fade effect has completed.");
+                });
+            });
+        });
+
+    </script>
+</head>
+<body>
+    <div id="flip">Click to slide the panel down or up</div>
+    <div id="panel">Hello world! This is a sliding panel. </div>
+        
+        <button id="fade">Toggle</button>
+        <div id="box" style="width:100px; height:100px; background:lightblue;">
+
+        </div>
+   
+
+
+    </div>
+</body>
+</html>
